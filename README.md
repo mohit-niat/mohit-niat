@@ -46,6 +46,7 @@ A modern, responsive restaurant website built using HTML, CSS, and JavaScript.
 ## 🤝 Connect With Me
 
 - GitHub: https://github.com/mohit-niat
+- LinkedIn: [Connect with me](YOUR_LINKEDIN_PROFILE_URL)
 
 ---
 
