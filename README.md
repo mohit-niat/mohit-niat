@@ -1,4 +1,8 @@
 
+<p align="center">
+  <img src="banner.png" width="100%" alt="Mohit Soni - Aspiring AI Engineer">
+</p>
+
 # Hey there! 👋 I'm Mohit Soni
 
 ### 🤖 Aspiring AI Engineer | B.Tech CSE (AI) | NIAT × Alard
